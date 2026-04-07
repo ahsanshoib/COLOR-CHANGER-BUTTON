@@ -1,0 +1,17 @@
+body{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  transition:0.4s;
+  color: rgb(23, 40, 40);
+}
+
+button{
+  padding:15px 30px;
+  font-size:18px;
+  border-radius: 10px;
+  background-color: darkkhaki;
+  color: chocolate;
+}
